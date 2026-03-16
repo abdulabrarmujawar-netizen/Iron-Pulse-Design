@@ -12,7 +12,7 @@ const galleryImages = [
   "https://images.unsplash.com/photo-1593079831268-3381b0c1239b?w=800&q=80",
   "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80",
   "https://images.unsplash.com/photo-1599901860904-17e066cebc79?w=800&q=80",
-  "https://images.unsplash.com/photo-1526506159807-6c003fa87ab6?w=800&q=80"
+  "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80"
 ];
 
 export default function Gallery() {
