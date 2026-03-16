@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For page transitions, scroll animations, and counter animations"
+  "react-hook-form": "For form state management"
+  "@hookform/resolvers": "For Zod schema validation with forms"
+  "zod": "For schema validation"
+  "date-fns": "For formatting dates in admin dashboard"
+  "recharts": "For admin dashboard charts if needed"
+
+images:
+  - path: "artifacts/iron-pulse/public/images/logo-icon.png"
+    description: "Minimalist lightning bolt or pulse icon in neon red, transparent background, suitable for a fitness brand logo"
+    aspect_ratio: "1:1"
+  - path: "artifacts/iron-pulse/public/images/hero-fallback.png"
+    description: "Dark, cinematic photo of heavy gym equipment with neon red lighting accents"
+    aspect_ratio: "16:9"
+
+notes:
+  - Backend API hooks are imported from @workspace/api-client-react
+  - Using Framer Motion for scroll reveals and layout animations
+  - Dark mode by default, no light mode toggle needed for this brand aesthetic
