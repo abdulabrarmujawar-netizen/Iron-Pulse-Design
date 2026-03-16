@@ -19,7 +19,7 @@ const programs = [
     price: 39,
     duration: "45 Min",
     trainer: "Sarah Chen",
-    image: "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=800&q=80",
+    image: "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80",
     desc: "High-energy sessions designed to torch calories, improve heart health, and build endurance through varied intervals."
   },
   {

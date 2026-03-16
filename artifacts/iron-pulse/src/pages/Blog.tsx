@@ -46,7 +46,7 @@ const articles = [
     date: "Sep 02, 2023",
     author: "Sarah Chen",
     category: "Cardio",
-    image: "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=800&q=80"
+    image: "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80"
   },
   {
     id: 6,
