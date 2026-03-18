@@ -25,7 +25,7 @@ export default function About() {
             <div className="absolute -inset-4 bg-primary/20 blur-[50px] rounded-full z-0" />
             {/* about story */}
             <img 
-              src="https://pixabay.com/get/gdeba5f8b2c5fa64d614fc20c21a18ed48eec34e267486e6da9640f2e2cbce6fb11f53f3e3499ae841161a76186f903f672db0eccc9c9f9e3eb876230346e5fad_1280.jpg" 
+              src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=900&q=80" 
               alt="Gym floor" 
               className="relative z-10 rounded-xl shadow-2xl border border-border"
             />
