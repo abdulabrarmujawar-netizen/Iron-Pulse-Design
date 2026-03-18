@@ -9,7 +9,7 @@ const galleryImages = [
   "https://images.unsplash.com/photo-1540496905036-5937c10647cc?w=800&q=80",   // weight rack
   "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80",   // crossfit deadlift
   "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80",   // personal training
-  "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=80",   // gym interior
+  "/images/gym-facility.jpg",                                                    // gym interior
   "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80",   // dumbbell rack
   "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=800&q=80",      // gym equipment room
   "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80",   // large gym interior
