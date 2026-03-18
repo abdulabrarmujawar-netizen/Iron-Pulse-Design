@@ -114,7 +114,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-primary/20 blur-[100px] rounded-full" />
               {/* about gym */}
               <img 
-                src="https://pixabay.com/get/g7052e0e964215589a019d4409bb08c02b818bb58ef1cee3b4f31776872a310371024e4c5c0c72d27a3cff8a3d46861983761fbd6643f021615ffd3e94515d5e6_1280.jpg" 
+                src="/images/gym-facility.jpg" 
                 alt="Gym facility" 
                 className="relative z-10 rounded-lg shadow-2xl border border-white/10"
               />
