@@ -4,15 +4,18 @@ import { X } from "lucide-react";
 
 // Using Unsplash images for a masonry style gallery
 const galleryImages = [
-  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80",
-  "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=80",
-  "https://images.unsplash.com/photo-1540496905036-5937c10647cc?w=800&q=80",
-  "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80",
-  "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80",
-  "https://images.unsplash.com/photo-1593079831268-3381b0c1239b?w=800&q=80",
-  "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80",
-  "https://images.unsplash.com/photo-1599901860904-17e066cebc79?w=800&q=80",
-  "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80"
+  "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80",   // gym floor with weights
+  "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=80",   // dumbbell training
+  "https://images.unsplash.com/photo-1540496905036-5937c10647cc?w=800&q=80",   // weight rack
+  "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80",   // crossfit deadlift
+  "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80",   // personal training
+  "https://images.unsplash.com/photo-1637666062717-1c6bcfa4a4df?w=800&q=80",   // gym interior
+  "https://images.unsplash.com/photo-1576678927484-cc907957088c?w=800&q=80",   // dumbbell rack
+  "https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=800&q=80",      // gym equipment room
+  "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80",   // large gym interior
+  "https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=800&q=80",   // weight training bench
+  "https://images.unsplash.com/photo-1526506159807-6c003fa87ab6?w=800&q=80",   // athlete workout
+  "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?w=800&q=80"    // gym full panorama
 ];
 
 export default function Gallery() {
